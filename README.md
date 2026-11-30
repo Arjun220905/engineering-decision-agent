@@ -4,7 +4,7 @@
 
 Trace turns timestamped meeting transcripts into editable architecture decisions, ADR drafts and assigned action items. Review the evidence, correct the wording and owners, then publish approved outputs to Linear, GitHub, Slack or Notion.
 
-[Open the reference app](https://engineering-decision-agent.arunkumar818203.chatgpt.site) · [Recorded walkthrough](docs/demo.mp4) · [Data contract](lib/types.ts) · [Integration guide](docs/integrations.md)
+[Visual walkthrough](docs/walkthrough.md) · [Download the recording (MP4)](https://raw.githubusercontent.com/Arjun220905/engineering-decision-agent/main/docs/demo.mp4) · [Data contract](lib/types.ts) · [Integration guide](docs/integrations.md)
 
 ![Trace meeting workspace](docs/workspace.png)
 
